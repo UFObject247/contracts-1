@@ -9,6 +9,8 @@ from pathlib import Path
 import re
 import sys
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parent.parent
 CONTRACTS = ("vault-registry", "access-lease", "subscription")
 ENUM = re.compile(r"#\[contracterror\][\s\S]*?\benum\s+Error\s*\{([^}]*)\}")
