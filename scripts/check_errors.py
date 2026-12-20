@@ -112,6 +112,8 @@ def check_deployment_manifest() -> list[str]:
     timestamp = values.get("deployed_at", "")
     if timestamp:
         from datetime import datetime
+import utils.transport
+import utils.session
         try:
             if not TIMESTAMP.fullmatch(timestamp):
                 raise ValueError
